@@ -284,7 +284,7 @@
   },
   {
     "id": "nft-parquet",
-    "latest": "0.0.1",
+    "latest": "0.0.4",
     "url": "https://github.com/incsteps/nft-parquet",
     "github": "incsteps/nft-parquet",
     "description": "Provides support for Parquet files.",
@@ -294,6 +294,18 @@
       {
         "version": "0.0.1",
         "url": "https://github.com/incsteps/nft-parquet/releases/download/0.0.1/nft-parquet-0.0.1.jar"
+      },
+      {
+        "version": "0.0.2",
+        "url": "https://github.com/incsteps/nft-parquet/releases/download/0.0.2/nft-parquet-0.0.2.jar"
+      },
+      {
+        "version": "0.0.3",
+        "url": "https://github.com/incsteps/nft-parquet/releases/download/0.0.3/nft-parquet-0.0.3.jar"
+      },
+      {
+        "version": "0.0.4",
+        "url": "https://github.com/incsteps/nft-parquet/releases/download/0.0.4/nft-parquet-0.0.4.jar"
       }
     ]
   }
