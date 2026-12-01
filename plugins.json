@@ -306,6 +306,10 @@
       {
         "version": "0.0.4",
         "url": "https://github.com/incsteps/nft-parquet/releases/download/0.0.4/nft-parquet-0.0.4.jar"
+      },
+      {
+        "version": "0.0.5",
+        "url": "https://github.com/incsteps/nft-parquet/releases/download/0.0.5/nft-parquet-0.0.5.jar"
       }
     ]
   }
