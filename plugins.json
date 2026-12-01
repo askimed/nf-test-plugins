@@ -288,7 +288,7 @@
   },
   {
     "id": "nft-parquet",
-    "latest": "0.0.4",
+    "latest": "0.0.5",
     "url": "https://github.com/incsteps/nft-parquet",
     "github": "incsteps/nft-parquet",
     "description": "Provides support for Parquet files.",
