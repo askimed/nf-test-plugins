@@ -124,7 +124,7 @@
   },
   {
     "id": "nft-utils",
-    "latest": "2.0.0",
+    "latest": "2.0.1",
     "url": "https://github.com/nf-core/nft-utils",
     "github": "nf-core/nft-utils",
     "description": "nf-test utility functions for Nextflow pipelines.",
@@ -194,6 +194,10 @@
       {
         "version": "2.0.0",
         "url": "https://github.com/nf-core/nft-utils/releases/download/2.0.0/nft-utils-2.0.0.jar"
+      },
+      {
+        "version": "2.0.1",
+        "url": "https://github.com/nf-core/nft-utils/releases/download/2.0.1/nft-utils-2.0.1.jar"
       }
     ]
   },
